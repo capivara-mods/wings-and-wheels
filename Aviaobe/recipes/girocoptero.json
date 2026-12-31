@@ -1,0 +1,45 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aviao:girocoptero"
+    },
+    "tags": [
+      "hangar_montagem"
+    ],
+    "pattern": [
+      "HOH",
+      "VPV",
+      "BMB"
+    ],
+    "key": {
+      "H": {
+        "item": "aviao:chapa"
+      },
+      "O": {
+        "item": "aviao:rotor"
+      },
+      "V": {
+        "item": "aviao:vidro_reforcado"
+      },
+      "P": {
+        "item": "aviao:painel"
+      },
+      "B": {
+        "item": "aviao:banco"
+      },
+      "M": {
+        "item": "aviao:motor"
+      }
+    },
+    "unlock": [
+      {
+        "item": "aviao:chapa"
+      }
+    ],
+    "result": {
+      "item": "aviao:girocoptero",
+      "count": 1
+    }
+  }
+}

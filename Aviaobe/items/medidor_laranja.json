@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "aviao:medidor_laranja",
+      "menu_category": {
+        "category": "none"
+      }
+    },
+    "components": {
+      "minecraft:icon": "aviao_medidor_laranja",
+      "minecraft:max_stack_size": 1,
+      "minecraft:display_name": {
+        "value": "aviao.item.medidor_laranja"
+      }
+    }
+  }
+}

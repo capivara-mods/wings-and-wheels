@@ -1,0 +1,39 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aviao:motor"
+    },
+    "tags": [
+      "hangar_montagem"
+    ],
+    "pattern": [
+      "HPH",
+      "PNP",
+      "HRH"
+    ],
+    "key": {
+      "H": {
+        "item": "aviao:chapa"
+      },
+      "P": {
+        "item": "minecraft:piston"
+      },
+      "N": {
+        "item": "minecraft:furnace"
+      },
+      "R": {
+        "item": "minecraft:redstone_block"
+      }
+    },
+    "unlock": [
+      {
+        "item": "aviao:chapa"
+      }
+    ],
+    "result": {
+      "item": "aviao:motor",
+      "count": 1
+    }
+  }
+}

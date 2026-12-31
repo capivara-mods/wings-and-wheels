@@ -1,0 +1,36 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aviao:lona"
+    },
+    "tags": [
+      "hangar_montagem"
+    ],
+    "pattern": [
+      "WSW",
+      "WHW",
+      "WSW"
+    ],
+    "key": {
+      "W": {
+        "tag": "minecraft:wool"
+      },
+      "S": {
+        "item": "minecraft:string"
+      },
+      "H": {
+        "item": "minecraft:honeycomb"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:crafting_table"
+      }
+    ],
+    "result": {
+      "item": "aviao:lona",
+      "count": 3
+    }
+  }
+}

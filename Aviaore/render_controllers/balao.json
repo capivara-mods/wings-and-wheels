@@ -1,0 +1,129 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.aviao_balao": {
+      "arrays": {
+        "textures": {
+          "Array.cores": [
+            "Texture.padrao",
+            "Texture.white",
+            "Texture.orange",
+            "Texture.magenta",
+            "Texture.light_blue",
+            "Texture.yellow",
+            "Texture.lime",
+            "Texture.pink",
+            "Texture.gray",
+            "Texture.silver",
+            "Texture.cyan",
+            "Texture.purple",
+            "Texture.blue",
+            "Texture.brown",
+            "Texture.green",
+            "Texture.red",
+            "Texture.black"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Array.cores[q.property('aviao:cor')]"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        },
+        {
+          "bau": "q.property('aviao:bau')"
+        },
+        {
+          "chama": "q.property('aviao:queimando')"
+        },
+        {
+          "acesa_pisca_0": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+        },
+        {
+          "acesa_pisca_1": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+        },
+        {
+          "acesa_pisca_2": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+        },
+        {
+          "acesa_pisca_3": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+        },
+        {
+          "acesa_pisca_4": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+        },
+        {
+          "acesa_pisca_5": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+        },
+        {
+          "acesa_pisca_6": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+        },
+        {
+          "acesa_pisca_7": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+        },
+        {
+          "acesa_pisca_topo": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+        },
+        {
+          "envelope": "!q.property('aviao:queimando')"
+        }
+      ]
+    },
+    "controller.render.aviao_balao_aceso": {
+      "arrays": {
+        "textures": {
+          "Array.cores": [
+            "Texture.padrao",
+            "Texture.white",
+            "Texture.orange",
+            "Texture.magenta",
+            "Texture.light_blue",
+            "Texture.yellow",
+            "Texture.lime",
+            "Texture.pink",
+            "Texture.gray",
+            "Texture.silver",
+            "Texture.cyan",
+            "Texture.purple",
+            "Texture.blue",
+            "Texture.brown",
+            "Texture.green",
+            "Texture.red",
+            "Texture.black"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Array.cores[q.property('aviao:cor')]"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "envelope": true
+        }
+      ],
+      "ignore_lighting": true,
+      "color": {
+        "r": 1.0,
+        "g": "0.93 + math.sin(q.life_time * 740) * 0.03",
+        "b": "0.8 + math.sin(q.life_time * 740) * 0.03",
+        "a": 1.0
+      }
+    }
+  }
+}

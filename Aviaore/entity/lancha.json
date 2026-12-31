@@ -1,0 +1,69 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "aviao:lancha",
+      "materials": {
+        "default": "entity_emissive_alpha",
+        "vidro": "entity_alphablend"
+      },
+      "textures": {
+        "padrao": "textures/entity/lancha/padrao",
+        "white": "textures/entity/lancha/white",
+        "orange": "textures/entity/lancha/orange",
+        "magenta": "textures/entity/lancha/magenta",
+        "light_blue": "textures/entity/lancha/light_blue",
+        "yellow": "textures/entity/lancha/yellow",
+        "lime": "textures/entity/lancha/lime",
+        "pink": "textures/entity/lancha/pink",
+        "gray": "textures/entity/lancha/gray",
+        "silver": "textures/entity/lancha/silver",
+        "cyan": "textures/entity/lancha/cyan",
+        "purple": "textures/entity/lancha/purple",
+        "blue": "textures/entity/lancha/blue",
+        "brown": "textures/entity/lancha/brown",
+        "green": "textures/entity/lancha/green",
+        "red": "textures/entity/lancha/red",
+        "black": "textures/entity/lancha/black"
+      },
+      "geometry": {
+        "default": "geometry.aviao_lancha"
+      },
+      "particle_effects": {
+        "luz_ffffff_11_7": "aviao:luz_ffffff_11_7",
+        "luz_28d7ff_9_42": "aviao:luz_28d7ff_9_42"
+      },
+      "animations": {
+        "helice": "animation.aviao.lancha.helice",
+        "pose": "animation.aviao.lancha.pose",
+        "pisca_14": "animation.aviao.lancha.pisca_14",
+        "pisca_11": "animation.aviao.lancha.pisca_11"
+      },
+      "scripts": {
+        "initialize": [
+          "v.yaw = 0;",
+          "v.curva = 0;"
+        ],
+        "pre_animation": [
+          "t.giro = math.min_angle(q.body_y_rotation - v.yaw) / math.max(q.delta_time, 0.005);",
+          "v.yaw = q.body_y_rotation;",
+          "v.curva = math.lerp(v.curva, math.clamp(t.giro / 60, -1, 1), math.min(q.delta_time * 5, 1));"
+        ],
+        "animate": [
+          "helice",
+          "pose",
+          {
+            "pisca_14": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+          },
+          {
+            "pisca_11": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.aviao_lancha"
+      ],
+      "enable_attachables": false
+    }
+  }
+}

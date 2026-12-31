@@ -1,0 +1,45 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aviao:buggy"
+    },
+    "tags": [
+      "hangar_montagem"
+    ],
+    "pattern": [
+      "RGR",
+      "BCA",
+      "RMR"
+    ],
+    "key": {
+      "R": {
+        "item": "aviao:roda"
+      },
+      "G": {
+        "item": "minecraft:glass_pane"
+      },
+      "B": {
+        "item": "aviao:banco"
+      },
+      "C": {
+        "item": "aviao:chassi"
+      },
+      "A": {
+        "item": "aviao:bagageiro"
+      },
+      "M": {
+        "item": "aviao:motor"
+      }
+    },
+    "unlock": [
+      {
+        "item": "aviao:roda"
+      }
+    ],
+    "result": {
+      "item": "aviao:buggy",
+      "count": 1
+    }
+  }
+}

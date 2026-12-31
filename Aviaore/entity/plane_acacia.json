@@ -1,0 +1,70 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "aviao:plane_acacia",
+      "materials": {
+        "default": "entity_emissive_alpha",
+        "vidro": "entity_alphablend"
+      },
+      "textures": {
+        "padrao": "textures/entity/aviao/padrao",
+        "white": "textures/entity/aviao/white",
+        "orange": "textures/entity/aviao/orange",
+        "magenta": "textures/entity/aviao/magenta",
+        "light_blue": "textures/entity/aviao/light_blue",
+        "yellow": "textures/entity/aviao/yellow",
+        "lime": "textures/entity/aviao/lime",
+        "pink": "textures/entity/aviao/pink",
+        "gray": "textures/entity/aviao/gray",
+        "silver": "textures/entity/aviao/silver",
+        "cyan": "textures/entity/aviao/cyan",
+        "purple": "textures/entity/aviao/purple",
+        "blue": "textures/entity/aviao/blue",
+        "brown": "textures/entity/aviao/brown",
+        "green": "textures/entity/aviao/green",
+        "red": "textures/entity/aviao/red",
+        "black": "textures/entity/aviao/black"
+      },
+      "geometry": {
+        "default": "geometry.aviao_aviao"
+      },
+      "particle_effects": {
+        "luz_ffffff_9_7": "aviao:luz_ffffff_9_7",
+        "luz_ff3524_8_30": "aviao:luz_ff3524_8_30",
+        "luz_ff3524_10_30": "aviao:luz_ff3524_10_30"
+      },
+      "animations": {
+        "chao": "animation.aviao.aviao.chao",
+        "voo": "animation.aviao.aviao.voo",
+        "pisca_14": "animation.aviao.aviao.pisca_14"
+      },
+      "scripts": {
+        "initialize": [
+          "v.yaw = 0;",
+          "v.curva = 0;"
+        ],
+        "pre_animation": [
+          "t.giro = math.min_angle(q.body_y_rotation - v.yaw) / math.max(q.delta_time, 0.005);",
+          "v.yaw = q.body_y_rotation;",
+          "v.curva = math.lerp(v.curva, math.clamp(t.giro / 60, -1, 1), math.min(q.delta_time * 5, 1));"
+        ],
+        "animate": [
+          {
+            "chao": "!q.property('aviao:voando')"
+          },
+          {
+            "voo": "q.property('aviao:voando')"
+          },
+          {
+            "pisca_14": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.aviao_aviao"
+      ],
+      "enable_attachables": false
+    }
+  }
+}

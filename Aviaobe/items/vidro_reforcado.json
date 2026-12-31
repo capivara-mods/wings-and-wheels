@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "aviao:vidro_reforcado",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "aviao_vidro_reforcado",
+      "minecraft:display_name": {
+        "value": "aviao.item.vidro_reforcado"
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

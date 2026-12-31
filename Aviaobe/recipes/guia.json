@@ -1,0 +1,28 @@
+{
+ "format_version": "1.21.10",
+ "minecraft:recipe_shapeless": {
+  "description": {
+   "identifier": "aviao:guia"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "unlock": [
+   {
+    "item": "minecraft:book"
+   }
+  ],
+  "ingredients": [
+   {
+    "item": "minecraft:book"
+   },
+   {
+    "item": "aviao:chapa"
+   }
+  ],
+  "result": {
+   "item": "aviao:guia",
+   "count": 1
+  }
+ }
+}

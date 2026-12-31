@@ -1,0 +1,70 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "aviao:balao",
+      "materials": {
+        "default": "entity_emissive_alpha",
+        "vidro": "entity_alphablend"
+      },
+      "textures": {
+        "padrao": "textures/entity/balao/padrao",
+        "white": "textures/entity/balao/white",
+        "orange": "textures/entity/balao/orange",
+        "magenta": "textures/entity/balao/magenta",
+        "light_blue": "textures/entity/balao/light_blue",
+        "yellow": "textures/entity/balao/yellow",
+        "lime": "textures/entity/balao/lime",
+        "pink": "textures/entity/balao/pink",
+        "gray": "textures/entity/balao/gray",
+        "silver": "textures/entity/balao/silver",
+        "cyan": "textures/entity/balao/cyan",
+        "purple": "textures/entity/balao/purple",
+        "blue": "textures/entity/balao/blue",
+        "brown": "textures/entity/balao/brown",
+        "green": "textures/entity/balao/green",
+        "red": "textures/entity/balao/red",
+        "black": "textures/entity/balao/black"
+      },
+      "geometry": {
+        "default": "geometry.aviao_balao"
+      },
+      "particle_effects": {
+        "luz_fff0c0_19_30": "aviao:luz_fff0c0_19_30",
+        "luz_ff3524_24_30": "aviao:luz_ff3524_24_30"
+      },
+      "animations": {
+        "balanco": "animation.aviao.balao.balanco",
+        "pisca_16": "animation.aviao.balao.pisca_16",
+        "pisca_14": "animation.aviao.balao.pisca_14"
+      },
+      "scripts": {
+        "initialize": [
+          "v.yaw = 0;",
+          "v.curva = 0;"
+        ],
+        "pre_animation": [
+          "t.giro = math.min_angle(q.body_y_rotation - v.yaw) / math.max(q.delta_time, 0.005);",
+          "v.yaw = q.body_y_rotation;",
+          "v.curva = math.lerp(v.curva, math.clamp(t.giro / 60, -1, 1), math.min(q.delta_time * 5, 1));"
+        ],
+        "animate": [
+          "balanco",
+          {
+            "pisca_16": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+          },
+          {
+            "pisca_14": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.aviao_balao",
+        {
+          "controller.render.aviao_balao_aceso": "q.property('aviao:queimando')"
+        }
+      ],
+      "enable_attachables": false
+    }
+  }
+}

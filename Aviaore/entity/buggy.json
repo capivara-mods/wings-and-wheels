@@ -1,0 +1,62 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "aviao:buggy",
+      "materials": {
+        "default": "entity_emissive_alpha",
+        "vidro": "entity_alphablend"
+      },
+      "textures": {
+        "padrao": "textures/entity/buggy/padrao",
+        "white": "textures/entity/buggy/white",
+        "orange": "textures/entity/buggy/orange",
+        "magenta": "textures/entity/buggy/magenta",
+        "light_blue": "textures/entity/buggy/light_blue",
+        "yellow": "textures/entity/buggy/yellow",
+        "lime": "textures/entity/buggy/lime",
+        "pink": "textures/entity/buggy/pink",
+        "gray": "textures/entity/buggy/gray",
+        "silver": "textures/entity/buggy/silver",
+        "cyan": "textures/entity/buggy/cyan",
+        "purple": "textures/entity/buggy/purple",
+        "blue": "textures/entity/buggy/blue",
+        "brown": "textures/entity/buggy/brown",
+        "green": "textures/entity/buggy/green",
+        "red": "textures/entity/buggy/red",
+        "black": "textures/entity/buggy/black"
+      },
+      "geometry": {
+        "default": "geometry.aviao_buggy"
+      },
+      "particle_effects": {
+        "luz_ffa01e_10_42": "aviao:luz_ffa01e_10_42"
+      },
+      "animations": {
+        "rodas": "animation.aviao.buggy.rodas",
+        "pisca_11": "animation.aviao.buggy.pisca_11"
+      },
+      "scripts": {
+        "initialize": [
+          "v.yaw = 0;",
+          "v.curva = 0;"
+        ],
+        "pre_animation": [
+          "t.giro = math.min_angle(q.body_y_rotation - v.yaw) / math.max(q.delta_time, 0.005);",
+          "v.yaw = q.body_y_rotation;",
+          "v.curva = math.lerp(v.curva, math.clamp(t.giro / 60, -1, 1), math.min(q.delta_time * 5, 1));"
+        ],
+        "animate": [
+          "rodas",
+          {
+            "pisca_11": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.aviao_buggy"
+      ],
+      "enable_attachables": false
+    }
+  }
+}

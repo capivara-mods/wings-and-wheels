@@ -1,0 +1,45 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aviao:lancha"
+    },
+    "tags": [
+      "hangar_montagem"
+    ],
+    "pattern": [
+      " V ",
+      "PQB",
+      "EME"
+    ],
+    "key": {
+      "V": {
+        "item": "aviao:vidro_reforcado"
+      },
+      "P": {
+        "item": "aviao:painel"
+      },
+      "Q": {
+        "tag": "minecraft:boat"
+      },
+      "B": {
+        "item": "aviao:banco"
+      },
+      "E": {
+        "item": "aviao:helice"
+      },
+      "M": {
+        "item": "aviao:motor"
+      }
+    },
+    "unlock": [
+      {
+        "item": "aviao:vidro_reforcado"
+      }
+    ],
+    "result": {
+      "item": "aviao:lancha",
+      "count": 1
+    }
+  }
+}

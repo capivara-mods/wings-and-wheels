@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aviao:flutuadores"
+    },
+    "tags": [
+      "hangar_montagem"
+    ],
+    "pattern": [
+      "B B",
+      "HHH"
+    ],
+    "key": {
+      "B": {
+        "tag": "minecraft:boat"
+      },
+      "H": {
+        "item": "aviao:chapa"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:crafting_table"
+      }
+    ],
+    "result": {
+      "item": "aviao:flutuadores",
+      "count": 1
+    }
+  }
+}

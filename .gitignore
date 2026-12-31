@@ -1,0 +1,7 @@
+dist/
+node_modules/
+__pycache__/
+*.wav
+.DS_Store
+tools/vanilla/
+tools/lava_still.png

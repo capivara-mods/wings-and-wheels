@@ -1,0 +1,36 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aviao:rotor"
+    },
+    "tags": [
+      "hangar_montagem"
+    ],
+    "pattern": [
+      "HEH",
+      " D ",
+      "HEH"
+    ],
+    "key": {
+      "H": {
+        "item": "aviao:chapa"
+      },
+      "E": {
+        "item": "aviao:helice"
+      },
+      "D": {
+        "item": "minecraft:diamond"
+      }
+    },
+    "unlock": [
+      {
+        "item": "aviao:chapa"
+      }
+    ],
+    "result": {
+      "item": "aviao:rotor",
+      "count": 1
+    }
+  }
+}

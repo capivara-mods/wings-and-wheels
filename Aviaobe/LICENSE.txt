@@ -1,0 +1,15 @@
+Wings & Wheels — Minecraft Bedrock add-on
+Copyright (c) 2026 Adriano Rodrigues. All rights reserved.
+
+This add-on (behavior pack, resource pack, scripts, models, textures, sounds and
+tools) is proprietary. You may download it from its official page and use it in
+your own worlds and servers.
+
+You may NOT, without written permission from the author:
+- copy, re-upload, mirror or redistribute it, in whole or in part, on any site;
+- modify it and publish the modified version;
+- use its code, models, textures or sounds in other add-ons;
+- sell it or put it behind a paywall or link shortener.
+
+Todos os direitos reservados. Não copie, não republique e não redistribua este
+add-on, nem partes dele, sem autorização por escrito do autor.

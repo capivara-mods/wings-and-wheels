@@ -1,0 +1,74 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.aviao_aviao": {
+      "arrays": {
+        "textures": {
+          "Array.cores": [
+            "Texture.padrao",
+            "Texture.white",
+            "Texture.orange",
+            "Texture.magenta",
+            "Texture.light_blue",
+            "Texture.yellow",
+            "Texture.lime",
+            "Texture.pink",
+            "Texture.gray",
+            "Texture.silver",
+            "Texture.cyan",
+            "Texture.purple",
+            "Texture.blue",
+            "Texture.brown",
+            "Texture.green",
+            "Texture.red",
+            "Texture.black"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        },
+        {
+          "vidro": "Material.vidro"
+        }
+      ],
+      "textures": [
+        "Array.cores[q.property('aviao:cor')]"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        },
+        {
+          "rodas": "q.property('aviao:trem') == 'rodas'"
+        },
+        {
+          "roda_d": "q.property('aviao:trem') == 'rodas'"
+        },
+        {
+          "roda_e": "q.property('aviao:trem') == 'rodas'"
+        },
+        {
+          "flutuadores": "q.property('aviao:trem') == 'flutuadores'"
+        },
+        {
+          "bau": "q.property('aviao:bau')"
+        },
+        {
+          "acesa_pisca_asa_e": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+        },
+        {
+          "acesa_pisca_asa_d": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+        },
+        {
+          "acesa_pisca_barriga": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+        },
+        {
+          "acesa_pisca_cauda": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+        }
+      ]
+    }
+  }
+}

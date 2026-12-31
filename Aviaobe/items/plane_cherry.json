@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "aviao:plane_cherry",
+      "menu_category": {
+        "category": "none"
+      }
+    },
+    "components": {
+      "minecraft:icon": "aviao",
+      "minecraft:display_name": {
+        "value": "aviao.item.plane_cherry"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:durability": {
+        "max_durability": 1201
+      },
+      "aviao:colocar": {}
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aviao:painel"
+    },
+    "tags": [
+      "hangar_montagem"
+    ],
+    "pattern": [
+      "GGG",
+      "KLO",
+      "CRC"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:glass_pane"
+      },
+      "K": {
+        "item": "minecraft:compass"
+      },
+      "L": {
+        "item": "minecraft:lever"
+      },
+      "O": {
+        "item": "minecraft:clock"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:glass_pane"
+      }
+    ],
+    "result": {
+      "item": "aviao:painel",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "resource_pack_name": "vanilla",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "aviao_medidor_vazio": {
+      "textures": "textures/items/aviao_medidor_vazio"
+    },
+    "aviao_barreira": {
+      "textures": "textures/items/aviao_barreira"
+    },
+    "aviao_flutuadores": {
+      "textures": "textures/items/aviao_flutuadores"
+    },
+    "aviao_medidor_vermelho": {
+      "textures": "textures/items/aviao_medidor_vermelho"
+    },
+    "aviao_medidor_laranja": {
+      "textures": "textures/items/aviao_medidor_laranja"
+    },
+    "aviao_medidor_amarelo": {
+      "textures": "textures/items/aviao_medidor_amarelo"
+    },
+    "aviao_medidor_verde": {
+      "textures": "textures/items/aviao_medidor_verde"
+    },
+    "girocoptero": {
+      "textures": "textures/items/girocoptero"
+    },
+    "buggy": {
+      "textures": "textures/items/buggy"
+    },
+    "aviao_motor_turbo": {
+      "textures": "textures/items/aviao_motor_turbo"
+    },
+    "lancha": {
+      "textures": "textures/items/lancha"
+    },
+    "aviao_mostrador_0": {
+      "textures": "textures/items/aviao_mostrador_0"
+    },
+    "aviao_mostrador_1": {
+      "textures": "textures/items/aviao_mostrador_1"
+    },
+    "aviao_mostrador_2": {
+      "textures": "textures/items/aviao_mostrador_2"
+    },
+    "aviao_mostrador_3": {
+      "textures": "textures/items/aviao_mostrador_3"
+    },
+    "aviao_mostrador_4": {
+      "textures": "textures/items/aviao_mostrador_4"
+    },
+    "aviao_mostrador_5": {
+      "textures": "textures/items/aviao_mostrador_5"
+    },
+    "aviao_mostrador_6": {
+      "textures": "textures/items/aviao_mostrador_6"
+    },
+    "aviao_mostrador_7": {
+      "textures": "textures/items/aviao_mostrador_7"
+    },
+    "aviao_mostrador_8": {
+      "textures": "textures/items/aviao_mostrador_8"
+    },
+    "aviao_mostrador_9": {
+      "textures": "textures/items/aviao_mostrador_9"
+    },
+    "aviao_mostrador_10": {
+      "textures": "textures/items/aviao_mostrador_10"
+    },
+    "aviao_mostrador_11": {
+      "textures": "textures/items/aviao_mostrador_11"
+    },
+    "aviao_mostrador_12": {
+      "textures": "textures/items/aviao_mostrador_12"
+    },
+    "balao": {
+      "textures": "textures/items/balao"
+    },
+    "aviao_chapa": {
+      "textures": "textures/items/chapa"
+    },
+    "aviao_motor": {
+      "textures": "textures/items/motor"
+    },
+    "aviao_helice": {
+      "textures": "textures/items/helice"
+    },
+    "aviao_rotor": {
+      "textures": "textures/items/rotor"
+    },
+    "aviao_roda": {
+      "textures": "textures/items/roda"
+    },
+    "aviao_banco": {
+      "textures": "textures/items/banco"
+    },
+    "aviao_painel": {
+      "textures": "textures/items/painel"
+    },
+    "aviao_vidro_reforcado": {
+      "textures": "textures/items/vidro_reforcado"
+    },
+    "aviao_chassi": {
+      "textures": "textures/items/chassi"
+    },
+    "aviao_bagageiro": {
+      "textures": "textures/items/bagageiro"
+    },
+    "aviao_lona": {
+      "textures": "textures/items/lona"
+    },
+    "aviao_queimador": {
+      "textures": "textures/items/queimador"
+    },
+    "aviao_cesto": {
+      "textures": "textures/items/cesto"
+    },
+    "aviao_hangar_item": {
+      "textures": "textures/items/hangar"
+    },
+    "aviao": {
+      "textures": "textures/items/aviao"
+    },
+    "aviao_guia": {
+      "textures": "textures/items/aviao_guia"
+    }
+  }
+}

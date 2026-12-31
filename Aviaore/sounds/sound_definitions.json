@@ -1,0 +1,280 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "aviao.teco.motor": {
+      "category": "neutral",
+      "min_distance": 4,
+      "max_distance": 40,
+      "sounds": [
+        {
+          "name": "sounds/aviao/teco_motor",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.teco.motor.cabine": {
+      "category": "neutral",
+      "min_distance": 16,
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/aviao/teco_motor",
+          "volume": 1.0,
+          "is3D": false,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.teco.partida": {
+      "category": "neutral",
+      "min_distance": 4,
+      "max_distance": 40,
+      "sounds": [
+        {
+          "name": "sounds/aviao/teco_partida",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.teco.partida.cabine": {
+      "category": "neutral",
+      "min_distance": 16,
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/aviao/teco_partida",
+          "volume": 1.0,
+          "is3D": false,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.giro.motor": {
+      "category": "neutral",
+      "min_distance": 4,
+      "max_distance": 40,
+      "sounds": [
+        {
+          "name": "sounds/aviao/giro_motor",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.giro.motor.cabine": {
+      "category": "neutral",
+      "min_distance": 16,
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/aviao/giro_motor",
+          "volume": 1.0,
+          "is3D": false,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.giro.partida": {
+      "category": "neutral",
+      "min_distance": 4,
+      "max_distance": 40,
+      "sounds": [
+        {
+          "name": "sounds/aviao/giro_partida",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.giro.partida.cabine": {
+      "category": "neutral",
+      "min_distance": 16,
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/aviao/giro_partida",
+          "volume": 1.0,
+          "is3D": false,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.buggy.motor": {
+      "category": "neutral",
+      "min_distance": 4,
+      "max_distance": 20,
+      "sounds": [
+        {
+          "name": "sounds/aviao/buggy_motor",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.buggy.motor.cabine": {
+      "category": "neutral",
+      "min_distance": 16,
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/aviao/buggy_motor",
+          "volume": 1.0,
+          "is3D": false,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.buggy.partida": {
+      "category": "neutral",
+      "min_distance": 4,
+      "max_distance": 20,
+      "sounds": [
+        {
+          "name": "sounds/aviao/buggy_partida",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.buggy.partida.cabine": {
+      "category": "neutral",
+      "min_distance": 16,
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/aviao/buggy_partida",
+          "volume": 1.0,
+          "is3D": false,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.lancha.motor": {
+      "category": "neutral",
+      "min_distance": 4,
+      "max_distance": 28,
+      "sounds": [
+        {
+          "name": "sounds/aviao/lancha_motor",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.lancha.motor.cabine": {
+      "category": "neutral",
+      "min_distance": 16,
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/aviao/lancha_motor",
+          "volume": 1.0,
+          "is3D": false,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.lancha.partida": {
+      "category": "neutral",
+      "min_distance": 4,
+      "max_distance": 28,
+      "sounds": [
+        {
+          "name": "sounds/aviao/lancha_partida",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.lancha.partida.cabine": {
+      "category": "neutral",
+      "min_distance": 16,
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/aviao/lancha_partida",
+          "volume": 1.0,
+          "is3D": false,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.balao.queimador": {
+      "category": "neutral",
+      "min_distance": 4,
+      "max_distance": 24,
+      "sounds": [
+        {
+          "name": "sounds/aviao/balao_queimador",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.balao.queimador.cabine": {
+      "category": "neutral",
+      "min_distance": 16,
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/aviao/balao_queimador",
+          "volume": 1.0,
+          "is3D": false,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.balao.acende": {
+      "category": "neutral",
+      "min_distance": 4,
+      "max_distance": 24,
+      "sounds": [
+        {
+          "name": "sounds/aviao/balao_acende",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.balao.acende.cabine": {
+      "category": "neutral",
+      "min_distance": 16,
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/aviao/balao_acende",
+          "volume": 1.0,
+          "is3D": false,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.balao.vento": {
+      "category": "neutral",
+      "min_distance": 4,
+      "max_distance": 12,
+      "sounds": [
+        {
+          "name": "sounds/aviao/balao_vento",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "aviao.balao.vento.cabine": {
+      "category": "neutral",
+      "min_distance": 16,
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/aviao/balao_vento",
+          "volume": 1.0,
+          "is3D": false,
+          "load_on_low_memory": true
+        }
+      ]
+    }
+  }
+}

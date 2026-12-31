@@ -1,0 +1,2096 @@
+{
+ "namespace": "chest",
+ "aviao_vazio": {
+  "type": "panel",
+  "size": [
+   0,
+   0
+  ]
+ },
+ "aviao_slot_fundo": {
+  "type": "image",
+  "texture": "textures/ui/cell_image",
+  "size": [
+   "100%",
+   "100%"
+  ],
+  "layer": 1
+ },
+ "aviao_slot@common.container_item": {
+  "size": [
+   18,
+   18
+  ],
+  "$item_collection_name": "container_items",
+  "$cell_image_size": [
+   18,
+   18
+  ],
+  "$item_renderer_panel_size": [
+   18,
+   18
+  ],
+  "$item_renderer_size": [
+   16,
+   16
+  ],
+  "$item_renderer_offset": [
+   0,
+   0
+  ],
+  "$background_images": "chest.aviao_slot_fundo",
+  "$durability_bar_required": false,
+  "$storage_bar_required": false
+ },
+ "aviao_medidor@common.container_item": {
+  "size": [
+   20,
+   122
+  ],
+  "$item_collection_name": "container_items",
+  "$cell_image_size": [
+   20,
+   122
+  ],
+  "$item_renderer_panel_size": [
+   20,
+   122
+  ],
+  "$item_renderer_size": [
+   128,
+   128
+  ],
+  "$item_renderer_offset": [
+   0,
+   0
+  ],
+  "$background_images": "chest.aviao_vazio",
+  "$durability_bar_required": false,
+  "$storage_bar_required": false,
+  "$stack_count_required": false
+ },
+ "aviao_lava_anim": {
+  "anim_type": "flip_book",
+  "initial_uv": [
+   0,
+   0
+  ],
+  "frame_count": 32,
+  "frame_step": 16,
+  "fps": 2,
+  "easing": "linear"
+ },
+ "aviao_combustivel": {
+  "type": "panel",
+  "size": [
+   38,
+   177
+  ],
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "offset": [
+   178,
+   0
+  ],
+  "controls": [
+   {
+    "common_panel@common.common_panel": {
+     "$show_close_button": false
+    }
+   },
+   {
+    "dentro": {
+     "type": "panel",
+     "layer": 5,
+     "controls": [
+      {
+       "gota": {
+        "type": "image",
+        "texture": "textures/ui/aviao_gota",
+        "size": [
+         9,
+         11
+        ],
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         15,
+         7
+        ]
+       }
+      },
+      {
+       "lava": {
+        "type": "image",
+        "texture": "textures/ui/aviao_lava",
+        "size": [
+         16,
+         112
+        ],
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         11,
+         27
+        ],
+        "layer": 1,
+        "uv": "@chest.aviao_lava_anim",
+        "uv_size": [
+         16,
+         112
+        ]
+       }
+      },
+      {
+       "f_medidor": {
+        "type": "stack_panel",
+        "orientation": "horizontal",
+        "size": [
+         20,
+         122
+        ],
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         9,
+         22
+        ],
+        "collection_name": "container_items",
+        "controls": [
+         {
+          "s4@chest.aviao_medidor": {
+           "collection_index": 4
+          }
+         }
+        ],
+        "layer": 2
+       }
+      },
+      {
+       "vidro": {
+        "type": "image",
+        "texture": "textures/ui/aviao_tanque",
+        "size": [
+         20,
+         122
+        ],
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         9,
+         22
+        ],
+        "layer": 14
+       }
+      },
+      {
+       "f_2": {
+        "type": "stack_panel",
+        "orientation": "horizontal",
+        "size": [
+         18,
+         18
+        ],
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         10,
+         152
+        ],
+        "collection_name": "container_items",
+        "controls": [
+         {
+          "s2@chest.aviao_slot": {
+           "collection_index": 2
+          }
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "aviao_topo_aviao": {
+  "type": "panel",
+  "size": [
+   "100%",
+   85
+  ],
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "collection_name": "container_items",
+  "controls": [
+   {
+    "titulo": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "$aviao_nome",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      8,
+      6
+     ]
+    }
+   },
+   {
+    "r_0": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "aviao.tela.bau",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      17
+     ],
+     "font_scale_factor": 0.8
+    }
+   },
+   {
+    "f_0": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      18,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      27
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s0@chest.aviao_slot": {
+        "collection_index": 0
+       }
+      }
+     ]
+    }
+   },
+   {
+    "r_1": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "aviao.tela.trem",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      41,
+      17
+     ],
+     "font_scale_factor": 0.8
+    }
+   },
+   {
+    "f_1": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      18,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      41,
+      27
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s1@chest.aviao_slot": {
+        "collection_index": 1
+       }
+      }
+     ]
+    }
+   },
+   {
+    "r_3": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "aviao.tela.turbo",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      75,
+      17
+     ],
+     "font_scale_factor": 0.8
+    }
+   },
+   {
+    "f_3": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      18,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      75,
+      27
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s3@chest.aviao_slot": {
+        "collection_index": 3
+       }
+      }
+     ]
+    }
+   },
+   {
+    "r_5": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "aviao.tela.tinta",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      109,
+      17
+     ],
+     "font_scale_factor": 0.8
+    }
+   },
+   {
+    "f_5": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      18,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      109,
+      27
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s5@chest.aviao_slot": {
+        "collection_index": 5
+       }
+      }
+     ]
+    }
+   },
+   {
+    "f_bag1": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      162,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      49
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s9@chest.aviao_slot": {
+        "collection_index": 9
+       }
+      },
+      {
+       "s10@chest.aviao_slot": {
+        "collection_index": 10
+       }
+      },
+      {
+       "s11@chest.aviao_slot": {
+        "collection_index": 11
+       }
+      },
+      {
+       "s12@chest.aviao_slot": {
+        "collection_index": 12
+       }
+      },
+      {
+       "s13@chest.aviao_slot": {
+        "collection_index": 13
+       }
+      },
+      {
+       "s14@chest.aviao_slot": {
+        "collection_index": 14
+       }
+      },
+      {
+       "s15@chest.aviao_slot": {
+        "collection_index": 15
+       }
+      },
+      {
+       "s16@chest.aviao_slot": {
+        "collection_index": 16
+       }
+      },
+      {
+       "s17@chest.aviao_slot": {
+        "collection_index": 17
+       }
+      }
+     ]
+    }
+   },
+   {
+    "f_bag2": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      162,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      67
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s18@chest.aviao_slot": {
+        "collection_index": 18
+       }
+      },
+      {
+       "s19@chest.aviao_slot": {
+        "collection_index": 19
+       }
+      },
+      {
+       "s20@chest.aviao_slot": {
+        "collection_index": 20
+       }
+      },
+      {
+       "s21@chest.aviao_slot": {
+        "collection_index": 21
+       }
+      },
+      {
+       "s22@chest.aviao_slot": {
+        "collection_index": 22
+       }
+      },
+      {
+       "s23@chest.aviao_slot": {
+        "collection_index": 23
+       }
+      },
+      {
+       "s24@chest.aviao_slot": {
+        "collection_index": 24
+       }
+      },
+      {
+       "s25@chest.aviao_slot": {
+        "collection_index": 25
+       }
+      },
+      {
+       "s26@chest.aviao_slot": {
+        "collection_index": 26
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "aviao_painel_root_aviao@common.root_panel": {
+  "layer": 1,
+  "size": [
+   216,
+   177
+  ],
+  "controls": [
+   {
+    "janela": {
+     "type": "panel",
+     "size": [
+      176,
+      177
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "controls": [
+      {
+       "common_panel@common.common_panel": {}
+      }
+     ]
+    }
+   },
+   {
+    "combustivel@chest.aviao_combustivel": {}
+   },
+   {
+    "chest_panel": {
+     "type": "panel",
+     "layer": 5,
+     "size": [
+      176,
+      177
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "controls": [
+      {
+       "topo@chest.aviao_topo_aviao": {}
+      },
+      {
+       "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {}
+      },
+      {
+       "hotbar_grid@common.hotbar_grid_template": {}
+      },
+      {
+       "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {}
+      },
+      {
+       "flying_item_renderer@common.flying_item_renderer": {
+        "layer": 15
+       }
+      }
+     ]
+    }
+   },
+   {
+    "inventory_selected_icon_button@common.inventory_selected_icon_button": {}
+   },
+   {
+    "gamepad_cursor@common.gamepad_cursor_button": {}
+   }
+  ]
+ },
+ "aviao_topo_giro": {
+  "type": "panel",
+  "size": [
+   "100%",
+   85
+  ],
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "collection_name": "container_items",
+  "controls": [
+   {
+    "titulo": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "$aviao_nome",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      8,
+      6
+     ]
+    }
+   },
+   {
+    "r_0": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "aviao.tela.bau",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      17
+     ],
+     "font_scale_factor": 0.8
+    }
+   },
+   {
+    "f_0": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      18,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      27
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s0@chest.aviao_slot": {
+        "collection_index": 0
+       }
+      }
+     ]
+    }
+   },
+   {
+    "r_1": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "aviao.tela.trem",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      41,
+      17
+     ],
+     "font_scale_factor": 0.8
+    }
+   },
+   {
+    "f_1": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      18,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      41,
+      27
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s1@chest.aviao_slot": {
+        "collection_index": 1
+       }
+      }
+     ]
+    }
+   },
+   {
+    "r_5": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "aviao.tela.tinta",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      75,
+      17
+     ],
+     "font_scale_factor": 0.8
+    }
+   },
+   {
+    "f_5": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      18,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      75,
+      27
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s5@chest.aviao_slot": {
+        "collection_index": 5
+       }
+      }
+     ]
+    }
+   },
+   {
+    "f_bag1": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      162,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      49
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s9@chest.aviao_slot": {
+        "collection_index": 9
+       }
+      },
+      {
+       "s10@chest.aviao_slot": {
+        "collection_index": 10
+       }
+      },
+      {
+       "s11@chest.aviao_slot": {
+        "collection_index": 11
+       }
+      },
+      {
+       "s12@chest.aviao_slot": {
+        "collection_index": 12
+       }
+      },
+      {
+       "s13@chest.aviao_slot": {
+        "collection_index": 13
+       }
+      },
+      {
+       "s14@chest.aviao_slot": {
+        "collection_index": 14
+       }
+      },
+      {
+       "s15@chest.aviao_slot": {
+        "collection_index": 15
+       }
+      },
+      {
+       "s16@chest.aviao_slot": {
+        "collection_index": 16
+       }
+      },
+      {
+       "s17@chest.aviao_slot": {
+        "collection_index": 17
+       }
+      }
+     ]
+    }
+   },
+   {
+    "f_bag2": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      162,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      67
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s18@chest.aviao_slot": {
+        "collection_index": 18
+       }
+      },
+      {
+       "s19@chest.aviao_slot": {
+        "collection_index": 19
+       }
+      },
+      {
+       "s20@chest.aviao_slot": {
+        "collection_index": 20
+       }
+      },
+      {
+       "s21@chest.aviao_slot": {
+        "collection_index": 21
+       }
+      },
+      {
+       "s22@chest.aviao_slot": {
+        "collection_index": 22
+       }
+      },
+      {
+       "s23@chest.aviao_slot": {
+        "collection_index": 23
+       }
+      },
+      {
+       "s24@chest.aviao_slot": {
+        "collection_index": 24
+       }
+      },
+      {
+       "s25@chest.aviao_slot": {
+        "collection_index": 25
+       }
+      },
+      {
+       "s26@chest.aviao_slot": {
+        "collection_index": 26
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "aviao_painel_root_giro@common.root_panel": {
+  "layer": 1,
+  "size": [
+   216,
+   177
+  ],
+  "controls": [
+   {
+    "janela": {
+     "type": "panel",
+     "size": [
+      176,
+      177
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "controls": [
+      {
+       "common_panel@common.common_panel": {}
+      }
+     ]
+    }
+   },
+   {
+    "combustivel@chest.aviao_combustivel": {}
+   },
+   {
+    "chest_panel": {
+     "type": "panel",
+     "layer": 5,
+     "size": [
+      176,
+      177
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "controls": [
+      {
+       "topo@chest.aviao_topo_giro": {}
+      },
+      {
+       "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {}
+      },
+      {
+       "hotbar_grid@common.hotbar_grid_template": {}
+      },
+      {
+       "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {}
+      },
+      {
+       "flying_item_renderer@common.flying_item_renderer": {
+        "layer": 15
+       }
+      }
+     ]
+    }
+   },
+   {
+    "inventory_selected_icon_button@common.inventory_selected_icon_button": {}
+   },
+   {
+    "gamepad_cursor@common.gamepad_cursor_button": {}
+   }
+  ]
+ },
+ "aviao_topo_buggy": {
+  "type": "panel",
+  "size": [
+   "100%",
+   85
+  ],
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "collection_name": "container_items",
+  "controls": [
+   {
+    "titulo": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "$aviao_nome",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      8,
+      6
+     ]
+    }
+   },
+   {
+    "r_0": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "aviao.tela.bau",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      17
+     ],
+     "font_scale_factor": 0.8
+    }
+   },
+   {
+    "f_0": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      18,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      27
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s0@chest.aviao_slot": {
+        "collection_index": 0
+       }
+      }
+     ]
+    }
+   },
+   {
+    "r_5": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "aviao.tela.tinta",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      41,
+      17
+     ],
+     "font_scale_factor": 0.8
+    }
+   },
+   {
+    "f_5": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      18,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      41,
+      27
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s5@chest.aviao_slot": {
+        "collection_index": 5
+       }
+      }
+     ]
+    }
+   },
+   {
+    "f_bag1": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      162,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      49
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s9@chest.aviao_slot": {
+        "collection_index": 9
+       }
+      },
+      {
+       "s10@chest.aviao_slot": {
+        "collection_index": 10
+       }
+      },
+      {
+       "s11@chest.aviao_slot": {
+        "collection_index": 11
+       }
+      },
+      {
+       "s12@chest.aviao_slot": {
+        "collection_index": 12
+       }
+      },
+      {
+       "s13@chest.aviao_slot": {
+        "collection_index": 13
+       }
+      },
+      {
+       "s14@chest.aviao_slot": {
+        "collection_index": 14
+       }
+      },
+      {
+       "s15@chest.aviao_slot": {
+        "collection_index": 15
+       }
+      },
+      {
+       "s16@chest.aviao_slot": {
+        "collection_index": 16
+       }
+      },
+      {
+       "s17@chest.aviao_slot": {
+        "collection_index": 17
+       }
+      }
+     ]
+    }
+   },
+   {
+    "f_bag2": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      162,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      67
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s18@chest.aviao_slot": {
+        "collection_index": 18
+       }
+      },
+      {
+       "s19@chest.aviao_slot": {
+        "collection_index": 19
+       }
+      },
+      {
+       "s20@chest.aviao_slot": {
+        "collection_index": 20
+       }
+      },
+      {
+       "s21@chest.aviao_slot": {
+        "collection_index": 21
+       }
+      },
+      {
+       "s22@chest.aviao_slot": {
+        "collection_index": 22
+       }
+      },
+      {
+       "s23@chest.aviao_slot": {
+        "collection_index": 23
+       }
+      },
+      {
+       "s24@chest.aviao_slot": {
+        "collection_index": 24
+       }
+      },
+      {
+       "s25@chest.aviao_slot": {
+        "collection_index": 25
+       }
+      },
+      {
+       "s26@chest.aviao_slot": {
+        "collection_index": 26
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "aviao_painel_root_buggy@common.root_panel": {
+  "layer": 1,
+  "size": [
+   216,
+   177
+  ],
+  "controls": [
+   {
+    "janela": {
+     "type": "panel",
+     "size": [
+      176,
+      177
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "controls": [
+      {
+       "common_panel@common.common_panel": {}
+      }
+     ]
+    }
+   },
+   {
+    "combustivel@chest.aviao_combustivel": {}
+   },
+   {
+    "chest_panel": {
+     "type": "panel",
+     "layer": 5,
+     "size": [
+      176,
+      177
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "controls": [
+      {
+       "topo@chest.aviao_topo_buggy": {}
+      },
+      {
+       "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {}
+      },
+      {
+       "hotbar_grid@common.hotbar_grid_template": {}
+      },
+      {
+       "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {}
+      },
+      {
+       "flying_item_renderer@common.flying_item_renderer": {
+        "layer": 15
+       }
+      }
+     ]
+    }
+   },
+   {
+    "inventory_selected_icon_button@common.inventory_selected_icon_button": {}
+   },
+   {
+    "gamepad_cursor@common.gamepad_cursor_button": {}
+   }
+  ]
+ },
+ "aviao_topo_lancha": {
+  "type": "panel",
+  "size": [
+   "100%",
+   85
+  ],
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "collection_name": "container_items",
+  "controls": [
+   {
+    "titulo": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "$aviao_nome",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      8,
+      6
+     ]
+    }
+   },
+   {
+    "r_0": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "aviao.tela.bau",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      17
+     ],
+     "font_scale_factor": 0.8
+    }
+   },
+   {
+    "f_0": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      18,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      27
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s0@chest.aviao_slot": {
+        "collection_index": 0
+       }
+      }
+     ]
+    }
+   },
+   {
+    "r_3": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "aviao.tela.turbo",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      41,
+      17
+     ],
+     "font_scale_factor": 0.8
+    }
+   },
+   {
+    "f_3": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      18,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      41,
+      27
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s3@chest.aviao_slot": {
+        "collection_index": 3
+       }
+      }
+     ]
+    }
+   },
+   {
+    "r_5": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "aviao.tela.tinta",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      75,
+      17
+     ],
+     "font_scale_factor": 0.8
+    }
+   },
+   {
+    "f_5": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      18,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      75,
+      27
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s5@chest.aviao_slot": {
+        "collection_index": 5
+       }
+      }
+     ]
+    }
+   },
+   {
+    "f_bag1": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      162,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      49
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s9@chest.aviao_slot": {
+        "collection_index": 9
+       }
+      },
+      {
+       "s10@chest.aviao_slot": {
+        "collection_index": 10
+       }
+      },
+      {
+       "s11@chest.aviao_slot": {
+        "collection_index": 11
+       }
+      },
+      {
+       "s12@chest.aviao_slot": {
+        "collection_index": 12
+       }
+      },
+      {
+       "s13@chest.aviao_slot": {
+        "collection_index": 13
+       }
+      },
+      {
+       "s14@chest.aviao_slot": {
+        "collection_index": 14
+       }
+      },
+      {
+       "s15@chest.aviao_slot": {
+        "collection_index": 15
+       }
+      },
+      {
+       "s16@chest.aviao_slot": {
+        "collection_index": 16
+       }
+      },
+      {
+       "s17@chest.aviao_slot": {
+        "collection_index": 17
+       }
+      }
+     ]
+    }
+   },
+   {
+    "f_bag2": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      162,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      67
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s18@chest.aviao_slot": {
+        "collection_index": 18
+       }
+      },
+      {
+       "s19@chest.aviao_slot": {
+        "collection_index": 19
+       }
+      },
+      {
+       "s20@chest.aviao_slot": {
+        "collection_index": 20
+       }
+      },
+      {
+       "s21@chest.aviao_slot": {
+        "collection_index": 21
+       }
+      },
+      {
+       "s22@chest.aviao_slot": {
+        "collection_index": 22
+       }
+      },
+      {
+       "s23@chest.aviao_slot": {
+        "collection_index": 23
+       }
+      },
+      {
+       "s24@chest.aviao_slot": {
+        "collection_index": 24
+       }
+      },
+      {
+       "s25@chest.aviao_slot": {
+        "collection_index": 25
+       }
+      },
+      {
+       "s26@chest.aviao_slot": {
+        "collection_index": 26
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "aviao_painel_root_lancha@common.root_panel": {
+  "layer": 1,
+  "size": [
+   216,
+   177
+  ],
+  "controls": [
+   {
+    "janela": {
+     "type": "panel",
+     "size": [
+      176,
+      177
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "controls": [
+      {
+       "common_panel@common.common_panel": {}
+      }
+     ]
+    }
+   },
+   {
+    "combustivel@chest.aviao_combustivel": {}
+   },
+   {
+    "chest_panel": {
+     "type": "panel",
+     "layer": 5,
+     "size": [
+      176,
+      177
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "controls": [
+      {
+       "topo@chest.aviao_topo_lancha": {}
+      },
+      {
+       "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {}
+      },
+      {
+       "hotbar_grid@common.hotbar_grid_template": {}
+      },
+      {
+       "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {}
+      },
+      {
+       "flying_item_renderer@common.flying_item_renderer": {
+        "layer": 15
+       }
+      }
+     ]
+    }
+   },
+   {
+    "inventory_selected_icon_button@common.inventory_selected_icon_button": {}
+   },
+   {
+    "gamepad_cursor@common.gamepad_cursor_button": {}
+   }
+  ]
+ },
+ "aviao_topo_balao": {
+  "type": "panel",
+  "size": [
+   "100%",
+   85
+  ],
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "collection_name": "container_items",
+  "controls": [
+   {
+    "titulo": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "$aviao_nome",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      8,
+      6
+     ]
+    }
+   },
+   {
+    "r_0": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "aviao.tela.bau",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      17
+     ],
+     "font_scale_factor": 0.8
+    }
+   },
+   {
+    "f_0": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      18,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      27
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s0@chest.aviao_slot": {
+        "collection_index": 0
+       }
+      }
+     ]
+    }
+   },
+   {
+    "r_5": {
+     "type": "label",
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "size": [
+      "default",
+      "default"
+     ],
+     "text": "aviao.tela.tinta",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      41,
+      17
+     ],
+     "font_scale_factor": 0.8
+    }
+   },
+   {
+    "f_5": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      18,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      41,
+      27
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s5@chest.aviao_slot": {
+        "collection_index": 5
+       }
+      }
+     ]
+    }
+   },
+   {
+    "f_bag1": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      162,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      49
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s9@chest.aviao_slot": {
+        "collection_index": 9
+       }
+      },
+      {
+       "s10@chest.aviao_slot": {
+        "collection_index": 10
+       }
+      },
+      {
+       "s11@chest.aviao_slot": {
+        "collection_index": 11
+       }
+      },
+      {
+       "s12@chest.aviao_slot": {
+        "collection_index": 12
+       }
+      },
+      {
+       "s13@chest.aviao_slot": {
+        "collection_index": 13
+       }
+      },
+      {
+       "s14@chest.aviao_slot": {
+        "collection_index": 14
+       }
+      },
+      {
+       "s15@chest.aviao_slot": {
+        "collection_index": 15
+       }
+      },
+      {
+       "s16@chest.aviao_slot": {
+        "collection_index": 16
+       }
+      },
+      {
+       "s17@chest.aviao_slot": {
+        "collection_index": 17
+       }
+      }
+     ]
+    }
+   },
+   {
+    "f_bag2": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      162,
+      18
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      7,
+      67
+     ],
+     "collection_name": "container_items",
+     "controls": [
+      {
+       "s18@chest.aviao_slot": {
+        "collection_index": 18
+       }
+      },
+      {
+       "s19@chest.aviao_slot": {
+        "collection_index": 19
+       }
+      },
+      {
+       "s20@chest.aviao_slot": {
+        "collection_index": 20
+       }
+      },
+      {
+       "s21@chest.aviao_slot": {
+        "collection_index": 21
+       }
+      },
+      {
+       "s22@chest.aviao_slot": {
+        "collection_index": 22
+       }
+      },
+      {
+       "s23@chest.aviao_slot": {
+        "collection_index": 23
+       }
+      },
+      {
+       "s24@chest.aviao_slot": {
+        "collection_index": 24
+       }
+      },
+      {
+       "s25@chest.aviao_slot": {
+        "collection_index": 25
+       }
+      },
+      {
+       "s26@chest.aviao_slot": {
+        "collection_index": 26
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "aviao_painel_root_balao@common.root_panel": {
+  "layer": 1,
+  "size": [
+   216,
+   177
+  ],
+  "controls": [
+   {
+    "janela": {
+     "type": "panel",
+     "size": [
+      176,
+      177
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "controls": [
+      {
+       "common_panel@common.common_panel": {}
+      }
+     ]
+    }
+   },
+   {
+    "combustivel@chest.aviao_combustivel": {}
+   },
+   {
+    "chest_panel": {
+     "type": "panel",
+     "layer": 5,
+     "size": [
+      176,
+      177
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "controls": [
+      {
+       "topo@chest.aviao_topo_balao": {}
+      },
+      {
+       "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {}
+      },
+      {
+       "hotbar_grid@common.hotbar_grid_template": {}
+      },
+      {
+       "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {}
+      },
+      {
+       "flying_item_renderer@common.flying_item_renderer": {
+        "layer": 15
+       }
+      }
+     ]
+    }
+   },
+   {
+    "inventory_selected_icon_button@common.inventory_selected_icon_button": {}
+   },
+   {
+    "gamepad_cursor@common.gamepad_cursor_button": {}
+   }
+  ]
+ },
+ "small_chest_panel": {
+  "$aviao_root_panel|default": "chest.aviao_vazio",
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_back",
+    "value": {
+     "aviao_panel@$aviao_root_panel": {}
+    }
+   }
+  ]
+ },
+ "small_chest_screen": {
+  "$aviao_title": "$container_title",
+  "modifications": [
+   {
+    "array_name": "variables",
+    "operation": "insert_back",
+    "value": [
+     {
+      "requires": "($aviao_title = '§r§0§0')",
+      "$aviao_root_panel": "chest.aviao_painel_root_aviao",
+      "$aviao_nome": "entity.aviao:plane.name",
+      "$moch_root_panel": "chest.aviao_vazio",
+      "$sols_root_panel": "chest.aviao_vazio"
+     },
+     {
+      "requires": "($aviao_title = '§r§0§1')",
+      "$aviao_root_panel": "chest.aviao_painel_root_aviao",
+      "$aviao_nome": "entity.aviao:plane_oak.name",
+      "$moch_root_panel": "chest.aviao_vazio",
+      "$sols_root_panel": "chest.aviao_vazio"
+     },
+     {
+      "requires": "($aviao_title = '§r§0§2')",
+      "$aviao_root_panel": "chest.aviao_painel_root_aviao",
+      "$aviao_nome": "entity.aviao:plane_spruce.name",
+      "$moch_root_panel": "chest.aviao_vazio",
+      "$sols_root_panel": "chest.aviao_vazio"
+     },
+     {
+      "requires": "($aviao_title = '§r§0§3')",
+      "$aviao_root_panel": "chest.aviao_painel_root_aviao",
+      "$aviao_nome": "entity.aviao:plane_birch.name",
+      "$moch_root_panel": "chest.aviao_vazio",
+      "$sols_root_panel": "chest.aviao_vazio"
+     },
+     {
+      "requires": "($aviao_title = '§r§0§4')",
+      "$aviao_root_panel": "chest.aviao_painel_root_aviao",
+      "$aviao_nome": "entity.aviao:plane_cherry.name",
+      "$moch_root_panel": "chest.aviao_vazio",
+      "$sols_root_panel": "chest.aviao_vazio"
+     },
+     {
+      "requires": "($aviao_title = '§r§0§5')",
+      "$aviao_root_panel": "chest.aviao_painel_root_aviao",
+      "$aviao_nome": "entity.aviao:plane_dark_oak.name",
+      "$moch_root_panel": "chest.aviao_vazio",
+      "$sols_root_panel": "chest.aviao_vazio"
+     },
+     {
+      "requires": "($aviao_title = '§r§0§6')",
+      "$aviao_root_panel": "chest.aviao_painel_root_aviao",
+      "$aviao_nome": "entity.aviao:plane_jungle.name",
+      "$moch_root_panel": "chest.aviao_vazio",
+      "$sols_root_panel": "chest.aviao_vazio"
+     },
+     {
+      "requires": "($aviao_title = '§r§0§7')",
+      "$aviao_root_panel": "chest.aviao_painel_root_aviao",
+      "$aviao_nome": "entity.aviao:plane_acacia.name",
+      "$moch_root_panel": "chest.aviao_vazio",
+      "$sols_root_panel": "chest.aviao_vazio"
+     },
+     {
+      "requires": "($aviao_title = '§r§0§8')",
+      "$aviao_root_panel": "chest.aviao_painel_root_giro",
+      "$aviao_nome": "entity.aviao:girocoptero.name",
+      "$moch_root_panel": "chest.aviao_vazio",
+      "$sols_root_panel": "chest.aviao_vazio"
+     },
+     {
+      "requires": "($aviao_title = '§r§0§9')",
+      "$aviao_root_panel": "chest.aviao_painel_root_buggy",
+      "$aviao_nome": "entity.aviao:buggy.name",
+      "$moch_root_panel": "chest.aviao_vazio",
+      "$sols_root_panel": "chest.aviao_vazio"
+     },
+     {
+      "requires": "($aviao_title = '§r§0§a')",
+      "$aviao_root_panel": "chest.aviao_painel_root_lancha",
+      "$aviao_nome": "entity.aviao:lancha.name",
+      "$moch_root_panel": "chest.aviao_vazio",
+      "$sols_root_panel": "chest.aviao_vazio"
+     },
+     {
+      "requires": "($aviao_title = '§r§0§b')",
+      "$aviao_root_panel": "chest.aviao_painel_root_balao",
+      "$aviao_nome": "entity.aviao:balao.name",
+      "$moch_root_panel": "chest.aviao_vazio",
+      "$sols_root_panel": "chest.aviao_vazio"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "aviao:girocoptero",
+      "materials": {
+        "default": "entity_emissive_alpha",
+        "vidro": "entity_alphablend"
+      },
+      "textures": {
+        "padrao": "textures/entity/girocoptero/padrao",
+        "white": "textures/entity/girocoptero/white",
+        "orange": "textures/entity/girocoptero/orange",
+        "magenta": "textures/entity/girocoptero/magenta",
+        "light_blue": "textures/entity/girocoptero/light_blue",
+        "yellow": "textures/entity/girocoptero/yellow",
+        "lime": "textures/entity/girocoptero/lime",
+        "pink": "textures/entity/girocoptero/pink",
+        "gray": "textures/entity/girocoptero/gray",
+        "silver": "textures/entity/girocoptero/silver",
+        "cyan": "textures/entity/girocoptero/cyan",
+        "purple": "textures/entity/girocoptero/purple",
+        "blue": "textures/entity/girocoptero/blue",
+        "brown": "textures/entity/girocoptero/brown",
+        "green": "textures/entity/girocoptero/green",
+        "red": "textures/entity/girocoptero/red",
+        "black": "textures/entity/girocoptero/black"
+      },
+      "geometry": {
+        "default": "geometry.aviao_girocoptero"
+      },
+      "particle_effects": {
+        "luz_ff3524_10_30": "aviao:luz_ff3524_10_30",
+        "luz_ff3524_11_30": "aviao:luz_ff3524_11_30",
+        "luz_ffffff_9_7": "aviao:luz_ffffff_9_7"
+      },
+      "animations": {
+        "rotor": "animation.aviao.girocoptero.rotor",
+        "pisca_14": "animation.aviao.girocoptero.pisca_14"
+      },
+      "scripts": {
+        "initialize": [
+          "v.yaw = 0;",
+          "v.curva = 0;"
+        ],
+        "pre_animation": [
+          "t.giro = math.min_angle(q.body_y_rotation - v.yaw) / math.max(q.delta_time, 0.005);",
+          "v.yaw = q.body_y_rotation;",
+          "v.curva = math.lerp(v.curva, math.clamp(t.giro / 60, -1, 1), math.min(q.delta_time * 5, 1));"
+        ],
+        "animate": [
+          "rotor",
+          {
+            "pisca_14": "(q.time_of_day < 0.25 || q.time_of_day > 0.75)"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.aviao_girocoptero"
+      ],
+      "enable_attachables": false
+    }
+  }
+}

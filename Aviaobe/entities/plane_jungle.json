@@ -1,0 +1,299 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "aviao:plane_jungle",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false,
+      "properties": {
+        "aviao:bau": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        },
+        "aviao:trem": {
+          "type": "enum",
+          "values": [
+            "rodas",
+            "flutuadores"
+          ],
+          "default": "rodas",
+          "client_sync": true
+        },
+        "aviao:decola": {
+          "type": "bool",
+          "default": false
+        },
+        "aviao:agua": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        },
+        "aviao:decolando": {
+          "type": "bool",
+          "default": false
+        },
+        "aviao:turbo": {
+          "type": "bool",
+          "default": false
+        },
+        "aviao:voando": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        },
+        "aviao:cor": {
+          "type": "int",
+          "range": [
+            0,
+            16
+          ],
+          "default": 5,
+          "client_sync": true
+        }
+      }
+    },
+    "component_groups": {
+      "aviao:quebrar": {
+        "minecraft:transformation": {
+          "into": "aviao:plane_jungle<despawn>",
+          "delay": 0.1,
+          "drop_inventory": true
+        },
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "all",
+              "deals_damage": "no"
+            }
+          ]
+        }
+      },
+      "despawn": {
+        "minecraft:instant_despawn": {}
+      },
+      "aviao:montar": {
+        "minecraft:rideable": {
+          "seat_count": 2,
+          "controlling_seat": 0,
+          "crouching_skip_interact": true,
+          "pull_in_entities": false,
+          "family_types": [
+            "player"
+          ],
+          "interact_text": "action.interact.mount",
+          "seats": [
+            {
+              "position": [
+                0,
+                0.75,
+                -0.25
+              ],
+              "min_rider_count": 0,
+              "max_rider_count": 2
+            },
+            {
+              "position": [
+                0,
+                0.75,
+                -1.25
+              ],
+              "min_rider_count": 1,
+              "max_rider_count": 2
+            }
+          ]
+        }
+      },
+      "aviao:puxar": {
+        "minecraft:rideable": {
+          "seat_count": 2,
+          "controlling_seat": 0,
+          "crouching_skip_interact": true,
+          "pull_in_entities": true,
+          "family_types": [
+            "player",
+            "mob"
+          ],
+          "interact_text": "action.interact.mount",
+          "seats": [
+            {
+              "position": [
+                0,
+                0.75,
+                -0.25
+              ],
+              "min_rider_count": 0,
+              "max_rider_count": 2
+            },
+            {
+              "position": [
+                0,
+                0.75,
+                -1.25
+              ],
+              "min_rider_count": 1,
+              "max_rider_count": 2
+            }
+          ],
+          "passenger_max_width": 1.0
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "aviao_veiculo",
+          "plane",
+          "inanimate"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 1.0,
+        "height": 1.5
+      },
+      "minecraft:health": {
+        "value": 50,
+        "max": 50
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "on_damage": {
+              "filters": {
+                "test": "rider_count",
+                "operator": ">",
+                "value": 0
+              }
+            },
+            "deals_damage": "no"
+          },
+          {
+            "on_damage": {
+              "filters": {
+                "all_of": [
+                  {
+                    "test": "rider_count",
+                    "operator": "==",
+                    "value": 0
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "value": "player"
+                  }
+                ]
+              },
+              "event": "aviao:quebrar"
+            },
+            "deals_damage": "no"
+          },
+          {
+            "cause": "all",
+            "deals_damage": "no"
+          }
+        ]
+      },
+      "minecraft:physics": {},
+      "minecraft:persistent": {},
+      "minecraft:nameable": {
+        "allow_name_tag_renaming": false,
+        "always_show": false
+      },
+      "minecraft:inventory": {
+        "private": false,
+        "inventory_size": 27,
+        "container_type": "container"
+      },
+      "minecraft:buoyant": {
+        "base_buoyancy": 1.0,
+        "apply_gravity": false,
+        "can_auto_step_from_liquid": true,
+        "movement_type": "none",
+        "liquid_blocks": [
+          "minecraft:water",
+          "minecraft:flowing_water"
+        ]
+      },
+      "minecraft:movement": {
+        "value": 0.2
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:input_ground_controlled": {},
+      "minecraft:can_power_jump": {},
+      "minecraft:horse.jump_strength": {
+        "value": {
+          "range_min": 0,
+          "range_max": 0
+        }
+      },
+      "minecraft:is_tamed": {},
+      "minecraft:behavior.player_ride_tamed": {
+        "priority": 1
+      },
+      "minecraft:underwater_movement": {
+        "value": 0
+      }
+    },
+    "events": {
+      "aviao:quebrar": {
+        "add": {
+          "component_groups": [
+            "aviao:quebrar"
+          ]
+        }
+      },
+      "despawn": {
+        "add": {
+          "component_groups": [
+            "despawn"
+          ]
+        }
+      },
+      "minecraft:entity_spawned": {
+        "add": {
+          "component_groups": [
+            "aviao:montar"
+          ]
+        }
+      },
+      "aviao:puxar_liga": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "aviao:montar"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "aviao:puxar"
+              ]
+            }
+          }
+        ]
+      },
+      "aviao:puxar_desliga": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "aviao:puxar"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "aviao:montar"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1267 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.aviao.aviao.chao": {
+      "loop": true,
+      "bones": {
+        "bone": {
+          "rotation": [
+            -2.5,
+            0,
+            0
+          ]
+        },
+        "helice": {
+          "rotation": [
+            0,
+            0,
+            "q.modified_distance_moved * 1200"
+          ]
+        },
+        "roda_e": {
+          "rotation": [
+            "q.modified_distance_moved * 180",
+            0,
+            0
+          ]
+        },
+        "roda_d": {
+          "rotation": [
+            "q.modified_distance_moved * 180",
+            0,
+            0
+          ]
+        },
+        "leme": {
+          "rotation": [
+            0,
+            "v.curva * -14",
+            0
+          ]
+        }
+      }
+    },
+    "animation.aviao.aviao.voo": {
+      "loop": true,
+      "bones": {
+        "helice": {
+          "rotation": [
+            0,
+            0,
+            "q.life_time * 2000"
+          ]
+        },
+        "root": {
+          "rotation": [
+            "q.target_x_rotation",
+            0,
+            0
+          ]
+        },
+        "bone": {
+          "rotation": [
+            0,
+            0,
+            "v.curva * -14"
+          ]
+        },
+        "aileron_d": {
+          "rotation": [
+            "v.curva * 16",
+            0,
+            0
+          ]
+        },
+        "aileron_e": {
+          "rotation": [
+            "v.curva * -16",
+            0,
+            0
+          ]
+        },
+        "leme": {
+          "rotation": [
+            0,
+            "v.curva * -14",
+            0
+          ]
+        },
+        "profundor": {
+          "rotation": [
+            "math.clamp(q.target_x_rotation * -0.4, -14, 14)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.aviao.aviao.pisca_14": {
+      "loop": true,
+      "animation_length": 1.4,
+      "bones": {
+        "acesa_pisca_asa_e": {
+          "scale": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.7": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.77": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.88": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.95": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "acesa_pisca_asa_d": {
+          "scale": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.7": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.77": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.88": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.95": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "acesa_pisca_barriga": {
+          "scale": {
+            "0.0": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.3": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "acesa_pisca_cauda": {
+          "scale": {
+            "0.0": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.3": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "particle_effects": {
+        "0.0": [
+          {
+            "effect": "luz_ff3524_8_30",
+            "locator": "pisca_barriga"
+          },
+          {
+            "effect": "luz_ff3524_10_30",
+            "locator": "pisca_cauda"
+          }
+        ],
+        "0.7": [
+          {
+            "effect": "luz_ffffff_9_7",
+            "locator": "pisca_asa_e"
+          },
+          {
+            "effect": "luz_ffffff_9_7",
+            "locator": "pisca_asa_d"
+          }
+        ],
+        "0.88": [
+          {
+            "effect": "luz_ffffff_9_7",
+            "locator": "pisca_asa_e"
+          },
+          {
+            "effect": "luz_ffffff_9_7",
+            "locator": "pisca_asa_d"
+          }
+        ]
+      }
+    },
+    "animation.aviao.girocoptero.rotor": {
+      "loop": true,
+      "bones": {
+        "rotor": {
+          "rotation": [
+            0,
+            "q.has_rider ? q.life_time * 900 : 0",
+            0
+          ]
+        },
+        "helice": {
+          "rotation": [
+            "q.has_rider ? q.life_time * 1400 : 0",
+            0,
+            0
+          ]
+        },
+        "bone": {
+          "rotation": [
+            0,
+            0,
+            "q.is_on_ground ? 0 : v.curva * -8"
+          ]
+        }
+      }
+    },
+    "animation.aviao.girocoptero.pisca_14": {
+      "loop": true,
+      "animation_length": 1.4,
+      "bones": {
+        "acesa_pisca_barriga": {
+          "scale": {
+            "0.0": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.3": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "acesa_pisca_cauda": {
+          "scale": {
+            "0.0": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.3": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "acesa_pisca_lado_e": {
+          "scale": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.7": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.77": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.88": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.95": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "acesa_pisca_lado_d": {
+          "scale": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.7": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.77": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.88": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.95": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "particle_effects": {
+        "0.0": [
+          {
+            "effect": "luz_ff3524_10_30",
+            "locator": "pisca_barriga"
+          },
+          {
+            "effect": "luz_ff3524_11_30",
+            "locator": "pisca_cauda"
+          }
+        ],
+        "0.7": [
+          {
+            "effect": "luz_ffffff_9_7",
+            "locator": "pisca_lado_e"
+          },
+          {
+            "effect": "luz_ffffff_9_7",
+            "locator": "pisca_lado_d"
+          }
+        ],
+        "0.88": [
+          {
+            "effect": "luz_ffffff_9_7",
+            "locator": "pisca_lado_e"
+          },
+          {
+            "effect": "luz_ffffff_9_7",
+            "locator": "pisca_lado_d"
+          }
+        ]
+      }
+    },
+    "animation.aviao.buggy.rodas": {
+      "loop": true,
+      "bones": {
+        "roda_te": {
+          "rotation": [
+            "q.modified_distance_moved * 112",
+            0,
+            0
+          ]
+        },
+        "roda_td": {
+          "rotation": [
+            "q.modified_distance_moved * 112",
+            0,
+            0
+          ]
+        },
+        "roda_fe": {
+          "rotation": [
+            "q.modified_distance_moved * 150",
+            "v.curva * 24",
+            0
+          ]
+        },
+        "roda_fd": {
+          "rotation": [
+            "q.modified_distance_moved * 150",
+            "v.curva * 24",
+            0
+          ]
+        },
+        "volante": {
+          "rotation": [
+            0,
+            0,
+            "v.curva * -70"
+          ]
+        },
+        "antena": {
+          "rotation": [
+            "math.sin(q.life_time * 340) * 7 * math.min(q.modified_move_speed, 1)",
+            0,
+            "math.sin(q.life_time * 250) * 5 * math.min(q.modified_move_speed, 1)"
+          ]
+        }
+      }
+    },
+    "animation.aviao.buggy.pisca_11": {
+      "loop": true,
+      "animation_length": 1.1,
+      "bones": {
+        "acesa_pisca_teto_e": {
+          "scale": {
+            "0.0": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.42": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "acesa_pisca_teto_d": {
+          "scale": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.55": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.97": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "particle_effects": {
+        "0.0": [
+          {
+            "effect": "luz_ffa01e_10_42",
+            "locator": "pisca_teto_e"
+          }
+        ],
+        "0.55": [
+          {
+            "effect": "luz_ffa01e_10_42",
+            "locator": "pisca_teto_d"
+          }
+        ]
+      }
+    },
+    "animation.aviao.lancha.helice": {
+      "loop": true,
+      "bones": {
+        "helice": {
+          "rotation": [
+            0,
+            0,
+            "q.has_rider ? q.life_time * (400 + 500 * q.property('aviao:planeio')) : 0"
+          ]
+        },
+        "volante": {
+          "rotation": [
+            0,
+            0,
+            "q.property('aviao:curva') * 35"
+          ]
+        },
+        "bandeira": {
+          "rotation": [
+            0,
+            "math.sin(q.life_time * (115 + 115 * q.property('aviao:planeio'))) * (6 + 5 * q.property('aviao:planeio'))",
+            0
+          ]
+        },
+        "bandeira2": {
+          "rotation": [
+            0,
+            "math.sin(q.life_time * (115 + 115 * q.property('aviao:planeio')) - 63) * (10 + 8 * q.property('aviao:planeio'))",
+            0
+          ]
+        },
+        "espuma": {
+          "scale": [
+            1,
+            1,
+            "1 + math.sin(q.life_time * 515) * 0.06"
+          ]
+        }
+      }
+    },
+    "animation.aviao.lancha.pose": {
+      "loop": true,
+      "bones": {
+        "bone": {
+          "rotation": [
+            "-2 * q.property('aviao:planeio')",
+            0,
+            "5 * q.property('aviao:curva') + (q.property('aviao:agua') && q.property('aviao:planeio') == 0 ? math.sin(q.life_time * 90) * 1.5 : 0)"
+          ],
+          "position": [
+            0,
+            "q.property('aviao:agua') ? math.sin(q.life_time * 70) * 0.5 : 0",
+            0
+          ]
+        }
+      }
+    },
+    "animation.aviao.lancha.pisca_14": {
+      "loop": true,
+      "animation_length": 1.4,
+      "bones": {
+        "acesa_pisca_arco": {
+          "scale": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.7": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.77": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.88": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.95": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "particle_effects": {
+        "0.7": [
+          {
+            "effect": "luz_ffffff_11_7",
+            "locator": "pisca_arco"
+          }
+        ],
+        "0.88": [
+          {
+            "effect": "luz_ffffff_11_7",
+            "locator": "pisca_arco"
+          }
+        ]
+      }
+    },
+    "animation.aviao.lancha.pisca_11": {
+      "loop": true,
+      "animation_length": 1.1,
+      "bones": {
+        "acesa_pisca_arco_e": {
+          "scale": {
+            "0.0": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.42": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "acesa_pisca_arco_d": {
+          "scale": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.55": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.97": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "particle_effects": {
+        "0.0": [
+          {
+            "effect": "luz_28d7ff_9_42",
+            "locator": "pisca_arco_e"
+          }
+        ],
+        "0.55": [
+          {
+            "effect": "luz_28d7ff_9_42",
+            "locator": "pisca_arco_d"
+          }
+        ]
+      }
+    },
+    "animation.aviao.balao.balanco": {
+      "loop": true,
+      "bones": {
+        "envelope": {
+          "rotation": [
+            "math.sin(q.life_time * 40) * 1.2",
+            0,
+            "math.cos(q.life_time * 33) * 1.2"
+          ]
+        },
+        "chama": {
+          "scale": [
+            1,
+            "1 + math.sin(q.life_time * 900) * 0.18",
+            1
+          ]
+        },
+        "flamulas": {
+          "rotation": [
+            "math.sin(q.life_time * 120) * 1.6",
+            "math.sin(q.life_time * 52) * 1.5",
+            "math.sin(q.life_time * 97) * 1.6"
+          ]
+        }
+      }
+    },
+    "animation.aviao.balao.pisca_16": {
+      "loop": true,
+      "animation_length": 1.6,
+      "bones": {
+        "acesa_pisca_0": {
+          "scale": {
+            "0.0": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.3": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "acesa_pisca_1": {
+          "scale": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.2": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.5": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "acesa_pisca_2": {
+          "scale": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.4": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.7": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "acesa_pisca_3": {
+          "scale": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.6": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.9": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "acesa_pisca_4": {
+          "scale": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.8": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "1.1": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "acesa_pisca_5": {
+          "scale": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.0": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "1.3": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "acesa_pisca_6": {
+          "scale": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.2": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "1.5": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "acesa_pisca_7": {
+          "scale": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.4": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "1.599": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "particle_effects": {
+        "0.0": [
+          {
+            "effect": "luz_fff0c0_19_30",
+            "locator": "pisca_0"
+          }
+        ],
+        "0.2": [
+          {
+            "effect": "luz_fff0c0_19_30",
+            "locator": "pisca_1"
+          }
+        ],
+        "0.4": [
+          {
+            "effect": "luz_fff0c0_19_30",
+            "locator": "pisca_2"
+          }
+        ],
+        "0.6": [
+          {
+            "effect": "luz_fff0c0_19_30",
+            "locator": "pisca_3"
+          }
+        ],
+        "0.8": [
+          {
+            "effect": "luz_fff0c0_19_30",
+            "locator": "pisca_4"
+          }
+        ],
+        "1.0": [
+          {
+            "effect": "luz_fff0c0_19_30",
+            "locator": "pisca_5"
+          }
+        ],
+        "1.2": [
+          {
+            "effect": "luz_fff0c0_19_30",
+            "locator": "pisca_6"
+          }
+        ],
+        "1.4": [
+          {
+            "effect": "luz_fff0c0_19_30",
+            "locator": "pisca_7"
+          }
+        ]
+      }
+    },
+    "animation.aviao.balao.pisca_14": {
+      "loop": true,
+      "animation_length": 1.4,
+      "bones": {
+        "acesa_pisca_topo": {
+          "scale": {
+            "0.0": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.3": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "particle_effects": {
+        "0.0": [
+          {
+            "effect": "luz_ff3524_24_30",
+            "locator": "pisca_topo"
+          }
+        ]
+      }
+    }
+  }
+}

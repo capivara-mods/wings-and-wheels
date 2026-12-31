@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aviao:roda"
+    },
+    "tags": [
+      "hangar_montagem"
+    ],
+    "pattern": [
+      "KKK",
+      "KIK",
+      "KKK"
+    ],
+    "key": {
+      "K": {
+        "item": "minecraft:dried_kelp"
+      },
+      "I": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:dried_kelp"
+      }
+    ],
+    "result": {
+      "item": "aviao:roda",
+      "count": 2
+    }
+  }
+}

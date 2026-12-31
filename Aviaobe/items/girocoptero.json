@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "aviao:girocoptero",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "girocoptero",
+      "minecraft:display_name": {
+        "value": "aviao.item.girocoptero"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:durability": {
+        "max_durability": 1201
+      },
+      "aviao:colocar": {}
+    }
+  }
+}

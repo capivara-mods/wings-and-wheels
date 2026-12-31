@@ -1,0 +1,39 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aviao:hangar"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "CCC",
+      "PBP",
+      "CMC"
+    ],
+    "key": {
+      "C": {
+        "item": "aviao:chapa"
+      },
+      "P": {
+        "item": "minecraft:piston"
+      },
+      "B": {
+        "item": "minecraft:anvil"
+      },
+      "M": {
+        "item": "minecraft:crafting_table"
+      }
+    },
+    "unlock": [
+      {
+        "item": "aviao:chapa"
+      }
+    ],
+    "result": {
+      "item": "aviao:hangar",
+      "count": 1
+    }
+  }
+}

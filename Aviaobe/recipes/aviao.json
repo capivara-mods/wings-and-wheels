@@ -1,0 +1,45 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aviao:aviao"
+    },
+    "tags": [
+      "hangar_montagem"
+    ],
+    "pattern": [
+      "LTL",
+      "EMP",
+      "TBT"
+    ],
+    "key": {
+      "L": {
+        "item": "aviao:lona"
+      },
+      "E": {
+        "item": "aviao:helice"
+      },
+      "M": {
+        "item": "aviao:motor"
+      },
+      "P": {
+        "item": "aviao:painel"
+      },
+      "B": {
+        "item": "aviao:banco"
+      },
+      "T": {
+        "tag": "minecraft:planks"
+      }
+    },
+    "unlock": [
+      {
+        "item": "aviao:lona"
+      }
+    ],
+    "result": {
+      "item": "aviao:plane_oak",
+      "count": 1
+    }
+  }
+}

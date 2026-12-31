@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aviao:cesto"
+    },
+    "tags": [
+      "hangar_montagem"
+    ],
+    "pattern": [
+      "T T",
+      "TAT",
+      "TTT"
+    ],
+    "key": {
+      "T": {
+        "item": "minecraft:stick"
+      },
+      "A": {
+        "item": "minecraft:barrel"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:stick"
+      }
+    ],
+    "result": {
+      "item": "aviao:cesto",
+      "count": 1
+    }
+  }
+}

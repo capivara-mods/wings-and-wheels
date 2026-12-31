@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "aviao:flutuadores",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "aviao_flutuadores",
+      "minecraft:max_stack_size": 1,
+      "minecraft:display_name": {
+        "value": "aviao.item.flutuadores"
+      }
+    }
+  }
+}

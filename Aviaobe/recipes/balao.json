@@ -1,0 +1,39 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aviao:balao"
+    },
+    "tags": [
+      "hangar_montagem"
+    ],
+    "pattern": [
+      "LLL",
+      "LQL",
+      "SCS"
+    ],
+    "key": {
+      "L": {
+        "item": "aviao:lona"
+      },
+      "Q": {
+        "item": "aviao:queimador"
+      },
+      "S": {
+        "item": "minecraft:string"
+      },
+      "C": {
+        "item": "aviao:cesto"
+      }
+    },
+    "unlock": [
+      {
+        "item": "aviao:lona"
+      }
+    ],
+    "result": {
+      "item": "aviao:balao",
+      "count": 1
+    }
+  }
+}

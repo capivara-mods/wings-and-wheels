@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aviao:chassi"
+    },
+    "tags": [
+      "hangar_montagem"
+    ],
+    "pattern": [
+      "BHB",
+      "H H",
+      "BHB"
+    ],
+    "key": {
+      "B": {
+        "item": "minecraft:iron_bars"
+      },
+      "H": {
+        "item": "aviao:chapa"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:iron_bars"
+      }
+    ],
+    "result": {
+      "item": "aviao:chassi",
+      "count": 1
+    }
+  }
+}

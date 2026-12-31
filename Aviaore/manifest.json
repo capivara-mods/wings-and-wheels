@@ -1,0 +1,35 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "pack.name",
+    "description": "pack.description",
+    "uuid": "66a639c2-df41-40ca-8bc5-503fa5fe023c",
+    "version": [
+      1,
+      2,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "81f19a91-a93e-4f83-86df-49c1f056bdde",
+      "version": [
+        1,
+        2,
+        1
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Adriano Rodrigues"
+    ],
+    "license": "All Rights Reserved"
+  }
+}
